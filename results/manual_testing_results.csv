@@ -1,0 +1,12 @@
+
+Test ID,Email Type,Expected Category,Predicted Category,Confidence,Result
+1,Professional Meeting,Work,Work,62.82%,Pass
+2,Assignment Reminder,Education,Education,53.36%,Pass
+3,Family Dinner,Personal,Personal,50.28%,Pass
+4,Weekend Discount,Promotions,Promotions,72.41%,Pass
+5,Software Project Update,Work,Work,49.23%,Pass
+6,University Examination,Education,Education,64.61%,Pass
+7,Thank You Message,Personal,Personal,58.68%,Pass
+8,Member Rewards,Promotions,Promotions,62.10%,Pass
+9,Client Project Deadline,Work,Work,71.72%,Pass
+10,Birthday Celebration,Personal,Personal,42.58%,Pass
