@@ -2,7 +2,8 @@
 
 ------------------------------------------
 # Team Members                              
-Muhammad Talha Shaikh (BSE-23S-143) (SE-8C) 
+Muhammad Talha Shaikh (BSE-23S-143) (SE-8C)
+
 Muhammad Hassan (BSE-23S-171) (SE-8C)
 
 # Course: NATURAL LANGUAGE PROCESSING
