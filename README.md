@@ -10,7 +10,7 @@ Muhammad Hassan (BSE-23S-171) (SE-8C)
 # Instructor: Ma’am Mahnoor
 ------------------------------------------
 # Work Distribution
-Muhammad Talha Shaikh
+1)Muhammad Talha Shaikh (BSE-23S-143)
 
 -Dataset preparation and management.
 -Text preprocessing using NLTK.
@@ -20,7 +20,7 @@ Muhammad Talha Shaikh
 -Email prediction system development.
 -Streamlit application development.
 
-Muhammad Hassan
+2)Muhammad Hassan (BSE-23S-171)
 
 -Dataset checking and organization.
 -Manual application testing.
