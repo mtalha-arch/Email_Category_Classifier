@@ -3,11 +3,12 @@
 ------------------------------------------
 # Team Members                              
 Muhammad Talha Shaikh (BSE-23S-143) (SE-8C)
+
 Muhammad Hassan (BSE-23S-171) (SE-8C)
 
-# Course: NATURAL LANGUAGE PROCESSING
-# Instructor: Ma’am Mahnoor
-# Submission Date: 25 Dec 2026
+Course: NATURAL LANGUAGE PROCESSING
+Instructor: Ma’am Mahnoor
+Submission Date: 25 Dec 2026
 ------------------------------------------
 # Work Distribution
 1)Muhammad Talha Shaikh (BSE-23S-143)
@@ -110,7 +111,7 @@ These results are based on the current dataset and may vary with different data.
 
 ## System Features
 - Enter or paste email text.
-- Automatically predict the email category.
+- Click on Classify Email to Predict the email category.
 - Display the model's estimated confidence.
 - View the four available categories.
 - Clear the email input.
@@ -128,7 +129,7 @@ Email_Category_Classifier/
 ├── results/
 │   ├── confusion_matrix.png
 │   └── manual_testing_results.csv
-├── Screenshots
+├── Screenshots/
 │   ├── Home_page.png
 │   ├── Model_comparison.png
 │   ├── Model_Training_Testing.png
@@ -152,6 +153,8 @@ Email_Category_Classifier/
 ```
 
 ## Installation and Setup
+
+Note: An active internet connection may be required on the first run to download NLTK resources.
 
 1. Download or clone the project repository.
 2. Open the project folder in VS Code.
@@ -183,4 +186,4 @@ The project includes a confusion matrix and manual testing results in the `resul
 The dataset is relatively small and manually prepared. A larger and more diverse dataset may improve the model's ability to classify different types of emails.
 
 ## Conclusion
-This project demonstrates how Natural Language Processing and Machine Learning can be used to automatically organize inserted emails into meaningful categories through a simple Streamlit application.
+This project classifies email text into four categories using NLP and Machine Learning. Users can enter or paste email text into the Streamlit application to receive a predicted category and estimated confidence score.
