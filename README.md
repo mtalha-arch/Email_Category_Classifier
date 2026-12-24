@@ -33,19 +33,19 @@ Muhammad Hassan (BSE-23S-171) (SE-8C)
 # 📸 Interface Showcases (Screenshots)
 
 # 1. Main Interface
-[Homepage](Screenshots/Home_page.png)
+![][Homepage](Screenshots/Home_page.png)
 
 # 2. Work Email Prediction
-(Screenshots/Prediction_work.png)
+![](Screenshots/Prediction_work.png)
 
 # 3. Education Email Prediction
-(Screenshots/Prediction_education.png)
+![](Screenshots/Prediction_education.png)
 
 # 4. Personal Email Prediction
-(Screenshots/Prediction_personal.png)
+![](Screenshots/Prediction_personal.png)
 
 # 5. Promotions Email Prediction
-(Screenshots/Prediction_promotions.png)
+![](Screenshots/Prediction_promotions.png)
 
 # Project Introduction
 Email Category Classifier is a Python-based NLP and Machine Learning project. It identifies the category of an email based on its text.
@@ -122,6 +122,7 @@ Email_Category_Classifier/
 ├── results/
 │   ├── confusion_matrix.png
 │   └── manual_testing_results.csv
+├── Screenshots
 ├── src/
 │   ├── email_predictor.py
 │   ├── model_comparison.py
