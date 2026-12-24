@@ -32,8 +32,8 @@ Muhammad Hassan (BSE-23S-171) (SE-8C)
 
 # 📸 Interface Showcases (Screenshots)
 
-# 1. Main Interface
-![][Homepage](Screenshots/Home_page.png)
+# 1. Main Interface (Homepage)
+![](Screenshots/Home_page.png)
 
 # 2. Work Email Prediction
 ![](Screenshots/Prediction_work.png)
