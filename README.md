@@ -8,7 +8,7 @@ Muhammad Hassan (BSE-23S-171) (SE-8C)
 
 Course: NATURAL LANGUAGE PROCESSING
 Instructor: Ma’am Mahnoor
-Submission Date: 25 Dec 2026
+Submission Date: 30 Dec 2026
 ------------------------------------------
 # Work Distribution
 1)Muhammad Talha Shaikh (BSE-23S-143)
@@ -31,7 +31,15 @@ Submission Date: 25 Dec 2026
 
 -------------------------------------------
 
-# 📸 Interface Showcases (Screenshots)
+# Submission Links
+
+# Interface Showcases (Screenshots)
+
+Live Website: https://emailcategoryclassifier-nlpproject.streamlit.app/
+
+Demo Video Link: https://drive.google.com/drive/folders/19rI5Gln9BUGPKXUkkbN4cWugBifRWPVc
+
+GitHub Repository: https://github.com/mtalha-arch/Email_Category_Classifier
 
 # 1. Main Interface (Homepage)
 ![](Screenshots/Home_page.png)
